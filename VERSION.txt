@@ -1,0 +1,1 @@
+MiraFriends Web 5.0.1 — IA dos Kwamis configurável, CORS endurecido e compatibilidade 5.0.0
